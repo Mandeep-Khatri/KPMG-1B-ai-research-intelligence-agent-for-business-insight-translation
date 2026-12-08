@@ -681,5 +681,3 @@ Their feedback helped guide the project from an early research pipeline into a c
 **Final AI Studio Project — Fall 2026**
 
 The primary development, testing, user interface, evaluation, documentation, and final presentation stages have been completed.
-
-Final Streamlit deployment is being prepared as part of the project delivery package.
