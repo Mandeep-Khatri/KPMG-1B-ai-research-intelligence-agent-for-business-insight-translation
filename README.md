@@ -669,6 +669,7 @@ We would like to thank:
 
 - **Christopher Jambor** — KPMG Challenge Advisor
 - **Alexandra Ladyzhensky** — AI Studio Coach
+- **Abhinav Raghunathan** — Business Owner
 - **Break Through Tech AI Studio**
 - **KPMG**
 
